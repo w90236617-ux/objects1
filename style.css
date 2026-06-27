@@ -1,0 +1,46 @@
+.btn{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    position: sticky;
+    top: 0;
+    background-color: white;
+    padding: 20px;
+    z-index: 99;
+}
+.btn>button{
+    width: 100px;
+    height: 50px;
+    background-color: wheat;
+    border: hidden ;
+    border-radius: 10px;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+}
+.btn>button:hover{
+transform:translateY(-3px) scale(1.04);   
+}
+.dom{
+    display: flex;
+    justify-content: center;
+    gap: 30px;  
+    flex-wrap:wrap;
+}
+.dom>div{
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    padding: 10px;
+    border: 2px solid wheat;
+    border-radius: 15px;
+    height: 400px;
+    width: 300px;
+    text-align: center;
+     transition:0.3s;
+
+}
+.dom>div:hover{
+  transform:translateY(-3px) scale(1.04);   
+}
+.dom>div>img{
+    width: 300px;
+    height: 300px;
+    border-radius: 15px;
+}
